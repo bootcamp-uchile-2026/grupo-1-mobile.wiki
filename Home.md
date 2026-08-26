@@ -24,3 +24,9 @@ A través de un prototipo interactivo desarrollado en **Kotlin** y **Jetpack Com
 * **Evento:** Implementación de la pantalla Ayuda (`AyudaScreen`) y conexión de navegación desde el BottomBar.
 * **Evento:** Implementación de la pantalla Cambios y Devoluciones (`CambiosYDevolucionesScreen`) y conexión de navegación desde la pantalla Ayuda.
 * **Commit:** [a43fbbc5890fed2d54d0f7a56fa3590026d22c9b](https://github.com/bootcamp-uchile-2026/grupo-1-mobile/commit/a43fbbc5890fed2d54d0f7a56fa3590026d22c9b)
+
+
+### [25-08-2026] - Finalización de la pantalla Carrito
+* **Evento:** Implementación de la pantalla Carrito (`CarritoScreen`) y conexión de navegación desde el TopBar.
+* **Evento:** Se agrega una pequeña interacción simulada con un IconButton eliminar producto y precio total dinámico.
+* **Commit:** [cb98f43b5095834ad9461a0c7dd47c23fd06648a](https://github.com/bootcamp-uchile-2026/grupo-1-mobile/commit/cb98f43b5095834ad9461a0c7dd47c23fd06648a)
