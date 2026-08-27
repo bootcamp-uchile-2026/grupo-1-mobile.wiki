@@ -53,7 +53,7 @@ La aplicación utiliza un contenedor maestro `Scaffold` en la vista `StyleNowApp
     *   **Selectores de Variante:** Permite al usuario interactuar dinámicamente con los botones de tallas (XS, S, M, L, XL) y colores, actualizando de forma visual e inmediata la opción activa.
     *   **Añadir al Carrito:** Botón interactivo estático que simula la adición del producto configurado al carro de compras (No hace nada).
     *   **Agregar a Favoritos:** Botón interactivo estático que simula la adición del producto a la lista de desados (No hace nada).
-    *   **Retroceso Seguro:** Al usar la flecha hacia atrás de la `AppTopBar`, se limpia la pila y regresa al Home de forma natural.
+    *   **Retroceso Seguro:** Al usar la flecha hacia atrás de la `AppTopBar`, se limpia la pila y regresa a la pantalla anterior.
 *   **Visual:** 
 
 <img src="https://dmtapp.cl/uploads/demo/1787795183_6a8f96ef770dd.jpeg" width="250" alt="Ficha Producto" /> <img src="https://dmtapp.cl/uploads/demo/1787795236_6a8f972406113.jpeg" width="250" alt="Selectores y Botones" />
@@ -76,6 +76,7 @@ La aplicación utiliza un contenedor maestro `Scaffold` en la vista `StyleNowApp
 *   **Descripción de Interacciones:**
     *   **Resumen de Precios:** Muestra el subtotal y el total de la orden de forma automatizada.
     *   **Finalizar Compra:** Botón que simula el llamado de checkout de forma estática (No hace nada).
+    *   **Retroceso Seguro:** Al usar la flecha hacia atrás de la `AppTopBar`, se limpia la pila y regresa a la pantalla anterior.
 *   **Anotación:** Esta pantalla no cuenta con iconos para navegar mediante el TopBar
 *   **Visual:** 
 
@@ -87,6 +88,7 @@ La aplicación utiliza un contenedor maestro `Scaffold` en la vista `StyleNowApp
 *   **Objetivo:** Centralizar las opciones de atención al cliente y soporte de postventa, facilitando enlaces directos de autoservicio para el usuario.
 *   **Descripción de Interacciones:**
     *   **Cambios y Devoluciones:** Botón que redirige al usuario a la pantalla detallada de políticas de postventa (`CambiosYDevolucionesScreen`).
+    *   **Retroceso Seguro:** Al usar la flecha hacia atrás de la `AppTopBar`, se limpia la pila y regresa a la pantalla anterior.
 *   **Visual:** 
 
 <img src="https://dmtapp.cl/uploads/demo/1787796151_6a8f9ab7f09a8.jpeg" width="250" alt="Pantalla Ayuda" />
