@@ -66,3 +66,14 @@ La aplicación utiliza un contenedor maestro `Scaffold` en la vista `StyleNowApp
 *   **Visual:**
 
 <img src="https://dmtapp.cl/uploads/demo/1787795652_6a8f98c49cf5b.jpeg" width="250" alt="Comunidad" /> <img src="https://dmtapp.cl/uploads/demo/1787795677_6a8f98dd904e5.jpeg" width="250" alt="Reseñas y banner inferior" />
+
+
+### 6. Pantalla: Carrito de Compras
+*   **Nombre:** `CarritoScreen` (`ui/screens/CarritoScreen.kt`)
+*   **Objetivo:** Permitir al usuario visualizar el listado de productos para compra y ver el desglose de totales antes de iniciar el flujo de pago.
+*   **Descripción de Interacciones:**
+    *   **Resumen de Precios:** Muestra el subtotal y el total de la orden de forma automatizada.
+    *   **Botón "Finalizar Compra":** Simula el llamado de checkout de forma estática (No hace nada).
+*   **Visual:** 
+
+<img src="https://dmtapp.cl/uploads/demo/1787795920_6a8f99d097f0a.jpeg" width="250" alt="Carrito de compras" />
