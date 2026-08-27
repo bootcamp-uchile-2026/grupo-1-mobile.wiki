@@ -16,17 +16,42 @@ La aplicación utiliza un contenedor maestro `Scaffold` en la vista `StyleNowApp
     *   **Acciones rápidas (ActionIcons):** Los iconos de Notificaciones, Favoritos y Carrito redirigen de forma directa a sus respectivas pantallas secundarias apilándolas sobre la pantalla activa.
 *   **Visual:**
 
-![TopBar](https://dmtapp.cl/uploads/demo/1787793817_6a8f91998eb29.jpeg)
+<img src="https://dmtapp.cl/uploads/demo/1787793817_6a8f91998eb29.jpeg" width="600" alt="TopBar" />
 
 
 ### 2. Componente: AppBottomBar
 *   **Nombre:** `AppBottomBar` (Composable reutilizable en `ui/components/AppBottomBar.kt`)
-*   **Objetivo:** Ofrecer el menú de navegación principal de pestañas inferiores para alternar entre los destinos primarios de la aplicación.
+*   **Objetivo:** Ofrecer el menú de navegación principal de pestañas inferiores(Home, Looks, Categorías, Mi Cuenta y Ayuda) para alternar entre los destinos primarios de la aplicación.
 *   **Descripción de Interacciones:**
     *   **Visibilidad condicional:** Visible de forma persistente para todas las pantallas.
     *   **Navegación de pestañas:** Cada pestaña está asociada a una ruta del enum `ScreenRoutes`. Al hacer clic en un item, realiza un enrutamiento que limpia la pila hasta el Home, evita instancias duplicadas y restaura los estados de las pestañas.
 *   **Visual:** 
 
-![BottomBar](https://dmtapp.cl/uploads/demo/1787794130_6a8f92d2b4887.jpeg)
+<img src="https://dmtapp.cl/uploads/demo/1787794130_6a8f92d2b4887.jpeg" width="600" alt="BottomBar" />
+
+
 ---
 
+## Fichas Técnicas de Pantallas Creadas
+
+### 3. Pantalla: Home
+*   **Nombre:** `HomeScreen` (`ui/screens/HomeScreen.kt`)
+*   **Objetivo:** Actuar como el portal de bienvenida y descubrimiento de StyleNow, presentando las categorías destacadas, colecciones de temporada y una grilla rápida con los productos estrella del catálogo.
+*   **Descripción de Interacciones:**
+    *   **Clic en Categoría Popular o Botón 'Comprar Ahora':** Navega hacia la pantalla de Catálogo (CatalogoScreen).
+    *   **Clic en Tarjeta de Producto:** Al presionar cualquier prenda de la grilla, actualiza reactivamente el estado en el `MainViewModel` y transiciona hacia la Ficha Detalle del Producto (FichaProductoScreen).
+*   **Visual:** 
+
+<img src="https://dmtapp.cl/uploads/demo/1787794460_6a8f941c51963.jpeg" width="250" alt="Home" /> <img src="https://dmtapp.cl/uploads/demo/1787794500_6a8f94442f159.jpeg" width="250" alt="Home" />
+
+
+### 4. Pantalla: Ficha de Detalle de Producto
+*   **Nombre:** `FichaProductoScreen` (`ui/screens/FichaProductoScreen.kt`)
+*   **Objetivo:** Exhibir la información comercial detallada de un producto seleccionado, precio, descripción, guía de tallas y selectores interactivos de variantes.
+*   **Descripción de Interacciones:**
+    *   **Selectores de Variante:** Permite al usuario interactuar dinámicamente con los botones de tallas (XS, S, M, L, XL) y colores, actualizando de forma visual e inmediata la opción activa.
+    *   **Añadir al Carrito:** Botón interactivo estático que simula la adición del producto configurado al carro de compras (No hace nada).
+    *   **Retroceso Seguro:** Al usar la flecha hacia atrás de la `AppTopBar`, se limpia la pila y regresa al Home de forma natural.
+*   **Visual:** 
+
+<img src="https://dmtapp.cl/uploads/demo/1787795183_6a8f96ef770dd.jpeg" width="250" alt="Ficha Producto" /> <img src="https://dmtapp.cl/uploads/demo/1787795236_6a8f972406113.jpeg" width="250" alt="Selectores y Botones" />
