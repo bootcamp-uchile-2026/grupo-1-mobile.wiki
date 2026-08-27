@@ -18,3 +18,15 @@ La aplicación utiliza un contenedor maestro `Scaffold` en la vista `StyleNowApp
 
 ![TopBar](https://dmtapp.cl/uploads/demo/1787793817_6a8f91998eb29.jpeg)
 
+
+### 2. Componente: AppBottomBar
+*   **Nombre:** `AppBottomBar` (Composable reutilizable en `ui/components/AppBottomBar.kt`)
+*   **Objetivo:** Ofrecer el menú de navegación principal de pestañas inferiores para alternar entre los destinos primarios de la aplicación.
+*   **Descripción de Interacciones:**
+    *   **Visibilidad condicional:** Visible de forma persistente para todas las pantallas.
+    *   **Navegación de pestañas:** Cada pestaña está asociada a una ruta del enum `ScreenRoutes`. Al hacer clic en un item, realiza un enrutamiento que limpia la pila hasta el Home, evita instancias duplicadas y restaura los estados de las pestañas.
+*   **Visual:** 
+
+![BottomBar](https://dmtapp.cl/uploads/demo/1787794130_6a8f92d2b4887.jpeg)
+---
+
