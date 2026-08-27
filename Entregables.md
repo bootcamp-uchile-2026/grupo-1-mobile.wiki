@@ -55,3 +55,14 @@ La aplicación utiliza un contenedor maestro `Scaffold` en la vista `StyleNowApp
 *   **Visual:** 
 
 <img src="https://dmtapp.cl/uploads/demo/1787795183_6a8f96ef770dd.jpeg" width="250" alt="Ficha Producto" /> <img src="https://dmtapp.cl/uploads/demo/1787795236_6a8f972406113.jpeg" width="250" alt="Selectores y Botones" />
+
+
+### 5. Pantalla: Comunidad
+*   **Nombre:** `ComunidadScreen` (`ui/screens/ComunidadScreen.kt`)
+*   **Objetivo:** Inspirar al usuario mediante un feed visual de outfits subidos por la comunidad y reseñas de productos, contrarrestando la incertidumbre de compra.
+*   **Descripción de Interacciones:**
+    *   **Exploración de Feed:** Navegación vertical fluida a través de tarjetas con desplazamiento horizontal.
+    *   **Retroceso Seguro:** Al usar la flecha hacia atrás de la `AppTopBar`, se limpia la pila y regresa a la pantalla anterior.
+*   **Visual:**
+
+<img src="https://dmtapp.cl/uploads/demo/1787795652_6a8f98c49cf5b.jpeg" width="250" alt="Comunidad" /> <img src="https://dmtapp.cl/uploads/demo/1787795677_6a8f98dd904e5.jpeg" width="250" alt="Reseñas y banner inferior" />
