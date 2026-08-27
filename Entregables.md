@@ -39,6 +39,7 @@ La aplicación utiliza un contenedor maestro `Scaffold` en la vista `StyleNowApp
 *   **Objetivo:** Actuar como el portal de bienvenida y descubrimiento de StyleNow, presentando las categorías destacadas, colecciones de temporada y una grilla rápida con los productos estrella del catálogo.
 *   **Descripción de Interacciones:**
     *   **Clic en Categoría Popular o Botón 'Comprar Ahora':** Navega hacia la pantalla de Catálogo (CatalogoScreen).
+    *   **Clic en Botón 'Comunidad':** Navega hacia la pantalla Comunidad (ComunidadScreen).
     *   **Clic en Tarjeta de Producto:** Al presionar cualquier prenda de la grilla, actualiza reactivamente el estado en el `MainViewModel` y transiciona hacia la Ficha Detalle del Producto (FichaProductoScreen).
 *   **Visual:** 
 
@@ -74,6 +75,40 @@ La aplicación utiliza un contenedor maestro `Scaffold` en la vista `StyleNowApp
 *   **Descripción de Interacciones:**
     *   **Resumen de Precios:** Muestra el subtotal y el total de la orden de forma automatizada.
     *   **Botón "Finalizar Compra":** Simula el llamado de checkout de forma estática (No hace nada).
+*   **Anotación:** Esta pantalla no cuenta con iconos para navegar mediante el TopBar
 *   **Visual:** 
 
 <img src="https://dmtapp.cl/uploads/demo/1787795920_6a8f99d097f0a.jpeg" width="250" alt="Carrito de compras" />
+
+
+### 7. Pantalla: Ayuda
+*   **Nombre:** `AyudaScreen` (`ui/screens/AyudaScreen.kt`)
+*   **Objetivo:** Centralizar las opciones de atención al cliente y soporte de postventa, facilitando enlaces directos de autoservicio para el usuario.
+*   **Descripción de Interacciones:**
+    *   **Clic en "Cambios y Devoluciones":** Transiciona y redirige al usuario a la pantalla detallada de políticas de postventa (`CambiosYDevolucionesScreen`).
+*   **Visual:** 
+
+<img src="https://dmtapp.cl/uploads/demo/1787796151_6a8f9ab7f09a8.jpeg" width="250" alt="Pantalla Ayuda" />
+
+
+### 8. Pantalla: Cambios y Devoluciones
+*   **Nombre:** `CambiosYDevolucionesScreen` (`ui/screens/CambiosYDevolucionesScreen.kt`)
+*   **Objetivo:** Informar de manera clara y transparente sobre el paso a paso y condiciones para gestionar cambios y reembolsos de prendas adquiridas en la plataforma.
+*   **Descripción de Interacciones:**
+    *   **Botón de Atrás (TopBar):** Retorna de manera controlada a la vista general de Soporte (`AyudaScreen`) sin romper el grafo de navegación ni recargar la pila.
+*   **Anotación:** Esta pantalla no cuenta con iconos para navegar mediante el TopBar
+*   **Visual:** 
+
+<img src="https://dmtapp.cl/uploads/demo/1787796306_6a8f9b5271efc.jpeg" width="250" alt="Cambios y Devoluciones" />
+
+
+### 9. Pantalla: Catálogo
+*   **Nombre:** `CatalogoScreen` (`ui/screens/CatalogoScreen.kt`)
+*   **Objetivo:** Desplegar una grilla estructurada de productos filtrada bajo la categoría seleccionada por el usuario (Mujer, Hombre, Accesorios, etc.) desde la pantalla de inicio.
+*   **Descripción de Interacciones:**
+    *   **Botones 'Filtrar' y 'Ordenar':** Simulan la organización de la grilla de productos (No hacen nada).
+    *   **Grilla de Productos:** Al presionar un producto de la categoría, actualiza el ViewModel y redirige a la PDP de dicho artículo.
+    *   **Botón Atrás:** Saca la pantalla del catálogo de la pila y regresa de manera limpia a la pantalla anterior.
+*   **Visual:** 
+
+<img src="https://dmtapp.cl/uploads/demo/1787796634_6a8f9c9a4fff8.jpeg" width="250" alt="Catalogo de Productos" />
