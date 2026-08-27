@@ -32,7 +32,7 @@ La aplicación utiliza un contenedor maestro `Scaffold` en la vista `StyleNowApp
 
 ---
 
-## Fichas Técnicas de Pantallas Creadas
+## Pantallas Creadas
 
 ### 3. Pantalla: Home
 *   **Nombre:** `HomeScreen` (`ui/screens/HomeScreen.kt`)
