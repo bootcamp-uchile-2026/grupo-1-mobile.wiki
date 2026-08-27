@@ -4,6 +4,20 @@ Esta página detalla el estado actual, la arquitectura de navegación y las pant
 
 El prototipo móvil ha sido construido íntegramente de forma nativa utilizando **Jetpack Compose** y la biblioteca oficial de **Jetpack Navigation**, implementando un diseño adaptativo a partir de los wireframes de baja fidelidad del equipo de UX/UI. Para garantizar su funcionamiento autónomo en esta fase, la interfaz se alimenta localmente de datos de prueba estructurados en la clase `DefaultData`.
 
+## Estructura de carpetas (MVVM)
+
+```text
+📦 cl.bootcamp.stylenow
+ ┣ 📂 data           
+ ┣ 📂 ui             
+ ┃ ┣ 📂 components   
+ ┃ ┣ 📂 screens      
+ ┃ ┣ 📂 screenstates 
+ ┃ ┗ 📂 theme        
+ ┣ 📂 viewmodel     
+ ┗ 📜 MainActivity   
+```
+
 ## Chasis Global de la Aplicación
 
 La aplicación utiliza un contenedor maestro `Scaffold` en la vista `StyleNowApp.kt` que orquesta la persistencia visual de las barras de navegación. Al documentar estas dos piezas clave primero, queda implícita su presencia y disponibilidad en el resto de las vistas de la aplicación (en las que **no** estén presente habrá una **anotación**).
