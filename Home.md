@@ -36,6 +36,15 @@ A través de un prototipo interactivo desarrollado en **Kotlin** y **Jetpack Com
 * **Evento:** Implementación de la pantalla Home (`HomeScreen`) y conexión de navegación desde el BottomBar.
 * **Evento:** Implementación de la pantalla Ficha Producto (`FichaProductoScreen`) y conexión de navegación desde la columna catalogo dentro del Home.
 * **Evento:** Implementación en MainViewModel para manejar el id de los productos para que la navegación sea correspondiente al producto seleccionado.
-* **Evento:** Creación de objeto Default Data para manejar los datos simulados(listaProductos, listaCategorias, listaTallas, listaColores).
+* **Evento:** Creación de objeto (`DefaultData`) para manejar los datos simulados(listaProductos, listaCategorias, listaTallas, listaColores).
 * **Evento:** Creación de enum SecondaryRoutes para manejar las pantallas secundarias(fuera del BottomBar).
 * **Commit:** [6780a51f5c4ef9145577f974d2e72490e51ee545](https://github.com/bootcamp-uchile-2026/grupo-1-mobile/commit/6780a51f5c4ef9145577f974d2e72490e51ee545)
+
+
+### [22-08-2026] - Arquitectura base + Dependencias Iniciales + Navegación básica
+* **Evento:** Implementación de estructura de carpetas MVVM(data, ui(+subcarpetas), viewmodel).
+* **Evento:** Implementación de dependencias necesarias para la entrega del Hito 1(viewmodel + navegación).
+* **Evento:** Creación Enum (`ScreenRoutes`) para la navegación del BottomBar.
+* **Evento:** Modularización del contenido de la app a (`StyleNowApp`).
+* **Evento:** Creación estructura base del Scaffold.
+* **Commit:** [91321fac0f19853fc6fc2bbea4ce6a3acbf342df](https://github.com/bootcamp-uchile-2026/grupo-1-mobile/commit/91321fac0f19853fc6fc2bbea4ce6a3acbf342df)
