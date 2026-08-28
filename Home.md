@@ -7,6 +7,14 @@ A través de un prototipo interactivo desarrollado en **Kotlin** y **Jetpack Com
 
 ----
 
+## Tecnologías Utilizadas
+* **Kotlin**
+* **Jetpack Compose**
+* **Jetpack Navigation**
+* **Arquitectura MVVM (Model-View-ViewModel)**
+
+----
+
 ## Changelog (Registro de cambios)
 
 **[26-08-2026] - Finalización de pantalla Catálogo**
